@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Website Pariwisata UPTD Kaimana</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        nav {
+            background: #0077b6;
+            padding: 15px;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        .hero {
+            background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e') no-repeat center;
+            background-size: cover;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .btn {
+            background: yellow;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .section {
+            padding: 40px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 10px;
+        }
+
+        .gallery img {
+            width: 100%;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.1);
+        }
+
+        .card {
+            border: 1px solid #ddd;
+            padding: 15px;
+            margin: 10px;
+            border-radius: 10px;
+        }
+
+        iframe {
+            width: 100%;
+            height: 400px;
+            border-radius: 10px;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <div><b>UPTD Kaimana</b></div>
+    <div>
+        <a href="#">Beranda</a>
+        <a href="#pariwisata">Pariwisata</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#video">Video</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+    <h1>Eksplorasi Wisata Kaimana</h1>
+    <p>Keindahan alam Papua yang masih alami</p>
+    <button class="btn" onclick="tampilPesan()">Lihat Destinasi</button>
+</div>
+
+<!-- PARIWISATA -->
+<div class="section" id="pariwisata">
+    <h2>Pariwisata Kaimana</h2>
+    <p>
+        Kaimana terkenal dengan Pantai Triton yang memiliki air laut jernih, pulau karst,
+        serta keindahan bawah laut yang luar biasa.
+    </p>
+</div>
+
+<!-- GALERI -->
+<div class="section" id="galeri">
+    <h2>Galeri Wisata</h2>
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" onclick="klikGambar()">
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470" onclick="klikGambar()">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" onclick="klikGambar()">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb" onclick="klikGambar()">
+    </div>
+</div>
+
+<!-- VIDEO -->
+<div class="section" id="video">
+    <h2>Video Wisata</h2>
+    <iframe src="https://www.youtube.com/embed/tgbNymZ7vqY"></iframe>
+</div>
+
+<!-- DETAIL -->
+<div class="section">
+    <h2>Detail Destinasi</h2>
+
+    <div class="card">
+        <h3>Pantai Triton</h3>
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" width="100%">
+        <p>Pantai dengan pemandangan laut jernih dan pulau karst yang indah.</p>
+        <button onclick="detail()">Lihat Detail</button>
+    </div>
+
+    <div class="card">
+        <h3>Pulau Kaimana</h3>
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470" width="100%">
+        <p>Destinasi wisata alam dengan keanekaragaman hayati yang kaya.</p>
+        <button onclick="detail()">Lihat Detail</button>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 UPTD Kaimana</p>
+</footer>
+
+<script>
+    function tampilPesan() {
+        alert("Selamat datang di Wisata Kaimana!");
+    }
+
+    function klikGambar() {
+        alert("Menampilkan gambar wisata");
+    }
+
+    function detail() {
+        alert("Menampilkan detail destinasi...");
+    }
+</script>
+
+</body>
+</html>
